@@ -51,6 +51,3 @@ class TextReader():
                 'cn': self.cn_dict.get(tid)
             }
         return ret_data
-    
-    
-        

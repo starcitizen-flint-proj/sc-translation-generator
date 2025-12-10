@@ -19,20 +19,21 @@ for filename in os.listdir('text_files'):
     with open(os.path.join('text_files', filename), 'r', encoding=config.ENCODE, errors='replace') as file:
         for line in read_file_lines(file):
             id, text = split_by_first_equal(line)
+            text = str(text)
             if text[-1] == '\n':
                 text = text[:-1]
-            files[file.replace('.ini', '')][id] = text
+            files[filename.replace('.ini', '')][id] = text
 
 # 暂时按照固定规则处理
 result = dict()
 ids = files['2lang_official'].keys()
 used = set()
 for id in ids:
-    groups = re.match(r'RR_([A-Z]{3})_(L\d)', id)
+    groups = re.match(r'RR_([A-Z]{3})_(L\d)', id) # 拉格朗日
     if groups and (not re.match(r'.*_desc.*', id)) and (not re.match(r'.*_Desc.*', id)):
         result[id] = f'{groups[1]}-{groups[2]} [{files["zh"][id]}]'
         used.add(id)
-    if re.match(r'FOB_.*_FOB', id) and (not re.match(r'.*_desc.*', id)) and (not re.match(r'.*_Desc.*', id)):
+    if re.match(r'FOB_.*_FOB', id) and (not re.match(r'.*_desc.*', id)) and (not re.match(r'.*_Desc.*', id)): # 
         result[id] = f'{files["en"][id]} - [{files["zh"][id]}]'
         used.add(id)
 

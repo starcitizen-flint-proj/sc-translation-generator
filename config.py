@@ -1,6 +1,6 @@
 import logging
 
-logging.basicConfig(level=logging.INFO, force=True)
+logging.basicConfig(level=logging.WARN, force=True)
 
 TEXT_FILE_DIR = 'text_files\\4.4.0'
 EN_FILE_NAME = 'en.ini'

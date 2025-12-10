@@ -12,3 +12,5 @@
 **/__pycache__/**
 **/test.ini
 /test.ini
+/en_ime
+/en_ime/*
