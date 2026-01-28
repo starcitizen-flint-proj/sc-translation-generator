@@ -1,6 +1,6 @@
 from ruleset.base_ruleset import BaseRuleset
 import config
-from utils import read_file_lines
+from tools.utils import read_file_lines
 
 class BombRuleset(BaseRuleset):
     
@@ -64,9 +64,3 @@ class GeneralReplaceRuleset(BaseRuleset):
         if tid not in self.id_set: 
             raise KeyError('文本ID不存在')
         return self.data[tid]
-
-# TODO
-# class RepRuleset(BaseRuleset):
-    
-#     def __init__(self) -> None:
-#         super().__init__()

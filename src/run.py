@@ -1,6 +1,6 @@
 import os
 import config
-from generation_manager import GenerationManager
+from src.generation_manager import GenerationManager
 from ruleset.cstone_ruleset import *
 from ruleset.local_ruleset import *
 

@@ -9,7 +9,15 @@ def read_file_lines(file: TextIOWrapper) -> list[str]:
     lines = content.splitlines()
     return lines
 
-class TextReader():
+class ConfigReader:
+
+    def __init__(
+        self,
+        config_file_path: str
+    ):
+        pass
+
+class TextReader:
     
     def __init__(
         self,
