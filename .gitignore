@@ -14,3 +14,8 @@
 /test.ini
 /en_ime
 /en_ime/*
+
+/.vscode/
+/.vscode/**
+
+config.yaml

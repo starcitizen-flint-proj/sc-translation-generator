@@ -1,4 +1,4 @@
-from base_ruleset import BaseRuleset
+from ruleset.base_ruleset import BaseRuleset
 import config
 from utils import read_file_lines
 

@@ -1,8 +1,8 @@
 import os
 import config
 from generation_manager import GenerationManager
-from cstone_ruleset import *
-from local_ruleset import *
+from ruleset.cstone_ruleset import *
+from ruleset.local_ruleset import *
 
 # TODO 在线拉取文本
 # 问题是没找到英文文本在哪（
